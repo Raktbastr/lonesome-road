@@ -1,0 +1,365 @@
+{
+  "supplies": [
+    {
+      "name": "Food",
+      "description": "Misc foods",
+      "cost": 1,
+      "weight": 0
+    },
+    {
+      "name": "Stimpak",
+      "description": "A Stimpak syringe, heals 25  HP",
+      "cost": 5,
+      "weight": 0.5
+    },
+    {
+      "name": "RadAway",
+      "description": "A pack of RadAway, removes 20 rad-points",
+      "cost": 5,
+      "weight": 0.5
+    },
+    {
+      "name": "RadX",
+      "description": "A bottle of RadX, removes 1 rad-severity",
+      "cost": 5,
+      "weight": 0.5
+    },
+    {
+      "name": "Med-x",
+      "description": "A vial of Med-X, reduces damage by 15% for 1 fight",
+      "cost": 10,
+      "weight": 0.5
+    },
+    {
+      "name": "Psycho",
+      "description": "A vial of Psycho, boosts damage by 15% for 1 fight",
+      "cost": 10,
+      "weight": 0.5
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Combat Knife",
+      "description": "A combat knife, does 5 slash damage",
+      "type": "weapon",
+      "value": "5",
+      "unit": "slash",
+      "cost": 5,
+      "weight": 1
+    },
+    {
+      "name": "Baseball Bat",
+      "description": "A baseball bat, does 5 bash damage",
+      "type": "weapon",
+      "value": "5",
+      "unit": "bash",
+      "cost": 5,
+      "weight": 2
+    },
+    {
+      "name": "10mm Pistol",
+      "description": "A 10mm pistol, does 10 ballistic damage",
+      "type": "weapon",
+      "value": "10",
+      "unit": "ballistic",
+      "cost": 10,
+      "weight": 2
+    },
+    {
+      "name": "Hunting Rifle",
+      "description": "A hunting rifle, does 15 ballistic damage",
+      "type": "weapon",
+      "value": "15",
+      "unit": "ballistic",
+      "cost": 15,
+      "weight": 3
+    },
+    {
+      "name": "Laser Pistol",
+      "description": "A laser pistol, does 20 laser damage",
+      "type": "weapon",
+      "value": "20",
+      "unit": "laser",
+      "cost": 20,
+      "weight": 4
+    },
+    {
+      "name": "Laser Rifle",
+      "description": "A laser rifle, does 25 laser damage",
+      "type": "weapon",
+      "value": "25",
+      "unit": "laser",
+      "cost": 25,
+      "weight": 5
+    },
+    {
+      "name": "Plasma Pistol",
+      "description": "A plasma pistol, does 30 plasma damage",
+      "type": "weapon",
+      "value": "30",
+      "unit": "plasma",
+      "cost": 30,
+      "weight": 6
+    },
+    {
+      "name": "Plasma Rifle",
+      "description": "A plasma rifle, does 35 plasma damage",
+      "type": "weapon",
+      "value": "35",
+      "unit": "plasma",
+      "cost": 35,
+      "weight": 7
+    },
+    {
+      "name": "Leather Armor",
+      "description": "A set of leather armor, good protection from laser weapons.",
+      "type": "armor",
+      "resistances": {
+        "ballistic": 2,
+        "slash": 2,
+        "laser": 5,
+        "plasma": 3
+      },
+      "unit": "dr",
+      "cost": 5,
+      "weight": 5
+    },
+    {
+      "name": "Sturdy Leather Armor",
+      "description": "A set of combat armor, better protection from laser and plasma weapons.",
+      "type": "armor",
+      "resistances": {
+        "ballistic": 5,
+        "slash": 5,
+        "laser": 10,
+        "plasma": 10
+      },
+      "unit": "dr",
+      "cost": 5,
+      "weight": 5
+    },
+    {
+      "name": "Raider Armor",
+      "description": "A set of raider armor, good protection from ballistic damage.",
+      "type": "armor",
+      "resistances": {
+        "ballistic": 5,
+        "slash": 3,
+        "laser": 2,
+        "plasma": 2
+      },
+      "unit": "dr",
+      "cost": 5,
+      "weight": 5
+    },
+    {
+      "name": "Metal Armor",
+      "description": "A set of raider armor, better protection from ballistic and slash damage.",
+      "type": "armor",
+      "resistances": {
+        "ballistic": 10,
+        "slash": 10,
+        "laser": 5,
+        "plasma": 5
+      },
+      "unit": "dr",
+      "cost": 5,
+      "weight": 5
+    },
+    {
+      "name": "Combat Armor",
+      "description": "A set of combat armor, better protection from all damage types.",
+      "type": "armor",
+      "resistances": {
+        "ballistic": 10,
+        "slash": 10,
+        "laser": 10,
+        "plasma": 10
+      },
+      "unit": "dr",
+      "cost": 5,
+      "weight": 5
+    },
+    {
+      "name": "Centurion Armor",
+      "description": "A set of Centurion armor, great protection from ballistic damage.",
+      "type": "armor",
+      "value": "5",
+      "unit": "dr",
+      "cost": 25,
+      "weight": 25
+    },
+    {
+      "name": "NCR Ranger Armor",
+      "description": "A set of NCR Ranger armor, great protection from laser and plasma weapons",
+      "type": "armor",
+      "value": "5",
+      "unit": "dr",
+      "cost": 30,
+      "weight": 30
+    },
+    {
+      "name": "T-45 Power Armor",
+      "description": "A set of T-45 Power Armor, protects against all damage types.",
+      "type": "powerarmor",
+      "resistances": {
+        "ballistic": 15,
+        "slash": 15,
+        "laser": 15,
+        "plasma": 15
+      },
+      "unit": "dt",
+      "cost": 5,
+      "weight": 5
+    },
+    {
+      "name": "T-60 Power Armor",
+      "description": "A set of T-60 Power Armor, good protection from all damage types.",
+      "type": "powerarmor",
+      "resistances": {
+        "ballistic": 25,
+        "slash": 25,
+        "laser": 25,
+        "plasma": 25
+      },
+      "unit": "dt",
+      "cost": 5,
+      "weight": 5
+    },
+    {
+      "name": "T-65 Power Armor",
+      "description": "A set of T-60 Power Armor, great protection from all damage types.",
+      "type": "powerarmor",
+      "resistances": {
+        "ballistic": 35,
+        "slash": 35,
+        "laser": 35,
+        "plasma": 35
+      },
+      "unit": "dt",
+      "cost": 5,
+      "weight": 5
+    },
+    {
+      "name": "X-01 Power Armor",
+      "description": "X-01 Power Armor, good protection from energy damage.",
+      "type": "powerarmor",
+      "resistances": {
+        "ballistic": 10,
+        "slash": 10,
+        "laser": 30,
+        "plasma": 30
+      },
+      "unit": "dt",
+      "cost": 5,
+      "weight": 5
+    },
+    {
+      "name": "APA MkI Power Armor",
+      "description": "APA MkI Power Armor, great protection from energy damage.",
+      "type": "powerarmor",
+      "resistances": {
+        "ballistic": 20,
+        "slash": 20,
+        "laser": 40,
+        "plasma": 40
+      },
+      "unit": "dt",
+      "cost": 5,
+      "weight": 5
+    },
+    {
+      "name": "APA MkII Power Armor",
+      "description": "APA MkII Power Armor, excellent protection from energy damage.",
+      "type": "powerarmor",
+      "resistances": {
+        "ballistic": 30,
+        "slash": 30,
+        "laser": 50,
+        "plasma": 50
+      },
+      "unit": "dt",
+      "cost": 5,
+      "weight": 5
+    },
+    {
+      "name": "Raider Power Armor",
+      "description": "Raider Power Armor, good protection from ballistic damage.",
+      "type": "powerarmor",
+      "resistances": {
+        "ballistic": 30,
+        "slash": 30,
+        "laser": 10,
+        "plasma": 10
+      },
+      "unit": "dt",
+      "cost": 5,
+      "weight": 5
+    },
+    {
+      "name": "Ultracite Power Armor",
+      "description": "Ultracite Power Armor, great protection from ballistic damage.",
+      "type": "powerarmor",
+      "resistances": {
+        "ballistic": 40,
+        "slash": 40,
+        "laser": 20,
+        "plasma": 20
+      },
+      "unit": "dt",
+      "cost": 5,
+      "weight": 5
+    },
+    {
+      "name": "T-51 Power Armor",
+      "description": "T-51 Power Armor, excellent protection from ballistic damage.",
+      "type": "powerarmor",
+      "resistances": {
+        "ballistic": 50,
+        "slash": 50,
+        "laser": 30,
+        "plasma": 30
+      },
+      "unit": "dt",
+      "cost": 5,
+      "weight": 5
+    },
+    {
+      "name": "Enclave Uniform",
+      "description": "Enclave uniform, standard issue",
+      "type": "armor",
+      "resistances": {
+        "ballistic": 0,
+        "slash": 0,
+        "laser": 0,
+        "plasma": 0
+      },
+      "unit": "dr",
+      "cost": 20,
+      "weight": 20
+    },
+    {
+      "name": "Excavator Power Armor",
+      "description": "Excavator Power Armor, +25% Chance to find extra loot",
+      "type": "powerarmor",
+      "resistances": {
+        "ballistic": 5,
+        "slash": 5,
+        "laser": 5,
+        "plasma": 5
+      },
+      "unit": "dt",
+      "cost": 5,
+      "weight": 5
+    },
+    {
+      "name": "Fists (Unarmed)",
+      "description": "Unarmed combat, does 5 bash damage",
+      "type": "weapon",
+      "value": "5",
+      "unit": "bash",
+      "cost": 5,
+      "weight": 1
+    }
+  ]
+}

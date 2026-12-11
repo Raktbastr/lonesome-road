@@ -1,0 +1,133 @@
+[
+  {
+    "name": "Dishonorable Discharge",
+    "description": "Deactivate MODUS at the Whitespring",
+    "unlocked": false
+  },
+  {
+    "name": "Force of Habit",
+    "description": "Destroy the Midwest BoS",
+    "unlocked": false
+  },
+  {
+    "name": "Profligate",
+    "description": "Destroy Flagstaff",
+    "unlocked": false
+  },
+  {
+    "name": "Fold",
+    "description": "Kill Mr.House",
+    "unlocked": false
+  },
+  {
+    "name": "Rockets Red Glare",
+    "description": "Activate the Hopeville nuke.",
+    "unlocked": false
+  },
+  {
+    "name": "Revenge",
+    "description": "Destroy Shady Sands or all NCR cities (path dependant)",
+    "unlocked": false
+  },
+  {
+    "name": "Eureka!",
+    "description": "Destroy Eureka",
+    "unlocked": false
+  },
+  {
+    "name": "Pit Stop",
+    "description": "Destroy Lost Hills",
+    "unlocked": false
+  },
+  {
+    "name": "Ash Heap Native",
+    "description": "Find the Excavator Power Armor",
+    "unlocked": false
+  },
+  {
+    "name": "Commie Scum",
+    "description": "Find the Chinese Stealth Suit",
+    "unlocked": false
+  },
+  {
+    "name": "Bots on Parade",
+    "description": "Reactivate the Calculator",
+    "unlocked": false
+  },
+  {
+    "name": "7 Karat Run",
+    "description": "Find the Platinum Chip",
+    "unlocked": false
+  },
+  {
+    "name": "What in the Goddamn!?",
+    "description": "Shoot and kill Benny in the Tops Casino",
+    "unlocked": false
+  },
+  {
+    "name": "A chore, like any other",
+    "description": "Defeat the Malpais Legate, winning the Battle of Hoover Dam",
+    "unlocked": false
+  },
+  {
+    "name": "Vault-Tec Loyalist",
+    "description": "Destroy Shady Sands with the Hopeville nuke",
+    "unlocked": false
+  },
+  {
+    "name": "For Auld Lang Syne",
+    "description": "Meet the Enclave Remnants in New Vegas"
+  },
+  {
+    "name": "High Roller",
+    "description": "Win a game of slots"
+  },
+  {
+    "name": "Rocket 69",
+    "description": "Apply the Jetpack upgrade to your T-60 Power Armor"
+  },
+  {
+    "name": "Overgrown",
+    "description": "Apply the Strangle Heart upgrade to your Ultracite Power Armor"
+  },
+  {
+    "name": "Gannon Would Be Proud",
+    "description": "Apply the Tesla upgrade to your APA Mk.I"
+  },
+  {
+    "name": "All that Glitters",
+    "description": "Discover the T-65 Power Armor"
+  },
+  {
+    "name": "Iconic",
+    "description": "Discover the T-51 Power Armor"
+  },
+  {
+    "name": "510 Years Old",
+    "description": "Discover the APA Mk.II"
+  },
+  {
+    "name": "Golden Branch",
+    "description": "Become Idolized within the NCR"
+  },
+  {
+    "name": "Frumentari",
+    "description": "Become Idolized within the Legion"
+  },
+  {
+    "name": "Double Agent",
+    "description": "Become Idolized within the Lost Hills Brotherhood"
+  },
+  {
+    "name": "Medal of Freedom",
+    "description": "Become Idolized within the Enclave"
+  },
+  {
+    "name": "Presidential Suite",
+    "description": "Become Idolized within New Vegas"
+  },
+  {
+    "name": "Uneasy Alliance",
+    "description": "Become Idolized within the Midwest Brotherhood"
+  }
+]

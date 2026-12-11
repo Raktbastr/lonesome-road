@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "jq -c '(.tool_input.file_path // \"\") as $f | if ($f | test(\"/src/\")) then {hookSpecificOutput:{hookEventName:\"PostToolUse\",additionalContext:\"You edited a file under src/. If this change affects architecture, commands, or project structure, update CLAUDE.md to match.\"}} else empty end' 2>/dev/null || true"
+          }
+        ]
+      }
+    ]
+  }
+}
